@@ -1,6 +1,6 @@
 [project]
 name = "open-data-philly-downloader"
-version = "0.2.1"
+version = "0.2.2"
 description = "Download any OpenDataPhilly Carto table to SQLite or CSV."
 authors = [{name = "Stephen Suffian", email = "stephen.suffian@pm.me"}]
 readme = "README.md"
